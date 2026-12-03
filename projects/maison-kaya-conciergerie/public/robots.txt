@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://maison-kaya-coniergerie.fr/sitemap.xml
+Sitemap: https://maison-kaya-conciergerie.fr/sitemap.xml
